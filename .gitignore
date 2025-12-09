@@ -1,0 +1,58 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Cache / build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# -------------------------
+# Project specific
+# -------------------------
+
+# API keys / env
+.env
+*.env
+
+# Input/Output folders
+inputfiles/*
+outputfiles/*
+
+# Keep folders but ignore content
+!inputfiles/.keep
+!outputfiles/.keep
+
+# Logs
+logs/
+*.log
+
+# Raw debug JSON
+*_raw.json
+
+# Temporary highlight files
+*_highlights.json
+
+# Editor specific
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
