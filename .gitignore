@@ -32,8 +32,8 @@ dist/
 *.env
 
 # Input/Output folders
-inputfiles/*
-outputfiles/*
+# inputfiles/*
+# outputfiles/*
 
 # Keep folders but ignore content
 !inputfiles/.keep

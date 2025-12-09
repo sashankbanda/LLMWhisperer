@@ -1,0 +1,96 @@
+0x01: 
+0x02: 
+0x03:                                 Tirumala Tirupati Devasthanams 
+0x04: 
+0x05:                                                                                                       8:00            PM 
+0x06:                                Special Entry Darshan(Sri TT) (Rs.300) 
+0x07:                                               Report at : ATC Circle 
+0x08:                                                                                                           01/07/2025                             IDJ240425162707451 
+0x09: 
+0x0A:     No. of free Laddus : 1                                        Important Information to the Pilgrims: 
+0x0B:                                                                   1. At the time of entry, all the pilgrims should carry individual ticket and shall produce the same original 
+0x0C:      Amount          : ₹ 300                                        photo ID used during booking. 
+0x0D:      Group Booking ID : IDJ24042516270745                         2. The Pilgrims shall wear traditional dress only. Male: Dhoti, Shirt/Kurtha, Pyjama. Female: Saree/Half 
+0x0E:                                                                     saree/Chudidar with dupatta. 
+0x0F:     Booking Date     : 24-04-2025                                 3. All the pilgrims shall report as per their time slot only and should not carry any luggage/electronic 
+0x10:     Pilgrim Name     : B varalakshmi                                gadgets while reporting. 
+0x11:                                                                   4. Pilgrims shall collects the Prasadam within 24 Hrs from the reporting time for Darshan. 
+0x12:      Contact No.     : XXXXXX1184 
+0x13:                                                                   5. All bookings are final; Postponement / Advancement / Cancellation / Refund is not allowed. 
+0x14:      Gender/Age      : Female/48                                  6. Pilgrims with cardiac disease and other comorbidities like diabetes, hypertension are advised to avoid 
+0x15:                                                                     climbing uphill to Tirumala. 
+0x16:     Photo ID Number : AADHAAR/XXXXXXXX4294 
+0x17:                                                                   7. TTD reserves the right of cancellation of Darshan under Special Circumstances. 
+0x18: 
+0x19: Note: Electronically generated details do not require any signature                                                                                                 Executive Officer, TTD 
+0x1A: 
+0x1B:                                 Tirumala Tirupati Devasthanams 
+0x1C: 
+0x1D:                                                                                                       8:00            PM 
+0x1E:                                Special Entry Darshan(Sri TT) (Rs.300) 
+0x1F:                                               Report at : ATC Circle 
+0x20:                                                                                                           01/07/2025                             IDJ240425162707452 
+0x21: 
+0x22:     No. of free Laddus : 1                                        Important Information to the Pilgrims: 
+0x23:                                                                   1. At the time of entry, all the pilgrims should carry individual ticket and shall produce the same original photo ID used 
+0x24:     Amount           : ₹ 300                                        during booking. 
+0x25:      Group Booking ID : IDJ24042516270745                         2. The Pilgrims shall wear traditional dress only. Male: Dhoti, Shirt/Kurtha, Pyjama. Female: Saree/Half 
+0x26:                                                                     saree/Chudidar with dupatta. 
+0x27:      Booking Date    : 24-04-2025 
+0x28:                                                                   3. All the pilgrims shall report as per their time slot only and should not carry any luggage/electronic gadgets while 
+0x29:      Pilgrim Name    : B reddy harshitha                            reporting. 
+0x2A:                                                                   4. Pilgrims shall collects the Prasadam within 24 Hrs from the reporting time for Darshan. 
+0x2B:     Gender/Age       : Female/17                                  5. All 
+0x2C:                                                                        bookings are final; Postponement / Advancement / Cancellation / Refund is not allowed. 
+0x2D:     Photo ID Number : AADHAAR/XXXXXXXX6033                        6. Pilgrims with cardiac disease and other comorbidities like diabetes, hypertension are advised to avoid climbing 
+0x2E:                                                                     uphill to Tirumala. 
+0x2F:                                                                   7. TTD reserves the right of cancellation of Darshan under Special Circumstances. 
+0x30: 
+0x31: Note: Electronically generated details do not require any signature                                                                                                 Executive Officer, TTD 
+0x32: 
+0x33:                                 Tirumala Tirupati Devasthanams 
+0x34: 
+0x35:                                                                                                       8:00            PM 
+0x36:                                Special Entry Darshan(Sri TT) (Rs.300) 
+0x37:                                               Report at : ATC Circle 
+0x38:                                                                                                           01/07/2025                             IDJ240425162707453 
+0x39: 
+0x3A:     No. of free Laddus : 1                                        Important Information to the Pilgrims: 
+0x3B:                                                                   1. At the time of entry, all the pilgrims should carry individual ticket and shall produce the same original photo ID used 
+0x3C:     Amount           : ₹ 300                                        during booking. 
+0x3D:      Group Booking ID : IDJ24042516270745                         2. The Pilgrims shall wear traditional dress only. Male: Dhoti, Shirt/Kurtha, Pyjama. Female: Saree/Half 
+0x3E:                                                                     saree/Chudidar with dupatta. 
+0x3F:     Booking Date     : 24-04-2025                                 3. All the pilgrims shall report as per their time slot only and should not carry any luggage/electronic gadgets while 
+0x40:     Pilgrim Name     : B prasanth sai                               reporting. 
+0x41:                                                                   4. Pilgrims shall collects the Prasadam within 24 Hrs from the reporting time for Darshan. 
+0x42:      Gender/Age      : Male/20 
+0x43:                                                                   5. All bookings are final; Postponement / Advancement / Cancellation / Refund is not allowed. 
+0x44:     Photo ID Number : AADHAAR/XXXXXXXX7917                        6. Pilgrims with cardiac disease and other comorbidities like diabetes, hypertension are advised to avoid climbing 
+0x45:                                                                     uphill to Tirumala. 
+0x46:                                                                   7. TTD reserves the right of cancellation of Darshan under Special Circumstances. 
+0x47: 
+0x48: Note: Electronically generated details do not require any signature                                                                                                 Executive Officer, TTD 
+0x49: 
+0x4A:                                 Tirumala Tirupati Devasthanams 
+0x4B: 
+0x4C:                                                                                                       8:00            PM 
+0x4D:                                Special Entry Darshan(Sri TT) (Rs.300) 
+0x4E:                                               Report at : ATC Circle 
+0x4F:                                                                                                           01/07/2025                             IDJ240425162707454 
+0x50: 
+0x51:     No. of free Laddus : 1                                        Important Information to the Pilgrims: 
+0x52:                                                                   1. At the time of entry, all the pilgrims should carry individual ticket and shall produce the same original photo ID used 
+0x53:     Amount           : ₹ 300                                        during booking. 
+0x54:      Group Booking ID : IDJ24042516270745                         2. The Pilgrims shall wear traditional dress only. Male: Dhoti, Shirt/Kurtha, Pyjama. Female: Saree/Half 
+0x55:                                                                     saree/Chudidar with dupatta. 
+0x56:      Booking Date    : 24-04-2025                                 3. All the pilgrims shall report as per their time slot only and should not carry any luggage/electronic gadgets while 
+0x57:     Pilgrim Name     : B venkata lakshumma                          reporting. 
+0x58:                                                                   4. Pilgrims shall collects the Prasadam within 24 Hrs from the reporting time for Darshan. 
+0x59:     Gender/Age       : Female/65                                  5. 
+0x5A:                                                                      All bookings are final; Postponement / Advancement / Cancellation / Refund is not allowed. 
+0x5B:     Photo ID Number : AADHAAR/XXXXXXXX3035                        6. Pilgrims with cardiac disease and other comorbidities like diabetes, hypertension are advised to avoid climbing 
+0x5C:                                                                     uphill to Tirumala. 
+0x5D:                                                                   7. TTD reserves the right of cancellation of Darshan under Special Circumstances. 
+0x5E: 
+0x5F: Note: Electronically generated details do not require any signature                                                                                                 Executive Officer, TTD 
+<<<
