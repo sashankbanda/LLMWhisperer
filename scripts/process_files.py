@@ -19,7 +19,14 @@ client = LLMWhispererClientV2(
 # -----------------------------------------
 # Helper: extract whisper hash reliably
 # -----------------------------------------
-def extract_whisper_hash(extraction):
+def extract_whisper_hash(result):
+    # Check top-level first
+    if "whisper_hash" in result:
+        return result["whisper_hash"]
+
+    # Then check inside extraction
+    extraction = result.get("extraction", {})
+
     possible_keys = [
         "whisper_hash",
         "whisper_hash_id",
@@ -31,12 +38,6 @@ def extract_whisper_hash(extraction):
     for key in possible_keys:
         if key in extraction:
             return extraction[key]
-
-    # If still missing, try nested structure
-    for key in possible_keys:
-        for k, v in extraction.items():
-            if isinstance(v, dict) and key in v:
-                return v[key]
 
     return None
 
@@ -51,11 +52,10 @@ def process_file(file_path):
             wait_for_completion=True,
             wait_timeout=300,
             output_mode="layout_preserving",
+            add_line_nos=True,   # <-- REQUIRED for bounding boxes
         )
 
-        extraction = result.get("extraction", {})
-
-        # Save raw extraction JSON for debugging
+        # Save raw JSON
         base = os.path.splitext(os.path.basename(file_path))[0]
         raw_path = os.path.join(OUTPUT_DIR, f"{base}_raw.json")
         with open(raw_path, "w", encoding="utf-8") as f:
@@ -63,18 +63,19 @@ def process_file(file_path):
 
         print(f"Saved raw extraction JSON: {raw_path}")
 
+        extraction = result.get("extraction", {})
         text = extraction.get("result_text", "")
 
-        whisper_hash = extract_whisper_hash(extraction)
+        whisper_hash = extract_whisper_hash(result)
 
-        if not whisper_hash:
-            print("⚠️ Warning: Could not find whisper hash. Highlighting skipped.")
+        if whisper_hash is None:
+            print("⚠️ Whisper hash missing. Skipping highlight.")
             return text, None
 
         return text, whisper_hash
 
-    except LLMWhispererClientException as e:
-        print(f"Error processing {file_path}: {e}")
+    except Exception as e:
+        print(f"Error: {e}")
         return None, None
 
 
@@ -127,4 +128,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-    
